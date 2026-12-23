@@ -1,0 +1,1182 @@
+{
+  "before": [
+    {
+      "service": "IAM",
+      "rule_id": "iam-assume-role-lacks-external-id-and-mfa",
+      "title": "Cross-Account AssumeRole Policy Lacks External ID and MFA",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-assume-role-policy-allows-all",
+      "title": "AssumeRole Policy Allows All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-ec2-role-without-instances",
+      "title": "Unused Role for EC2 Service",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-group-with-inline-policies",
+      "title": "Group with Inline Policies",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-group-with-no-users",
+      "title": "Group with No Users",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-group-policy-allows-NotActions",
+      "title": "Inline group Policy Allows \"NotActions\"",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-group-policy-allows-iam-PassRole",
+      "title": "Inline group Policy Allows \"iam:PassRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-group-policy-allows-sts-AssumeRole",
+      "title": "Inline group Policy Allows \"sts:AssumeRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-role-policy-allows-NotActions",
+      "title": "Inline role Policy Allows \"NotActions\"",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-role-policy-allows-iam-PassRole",
+      "title": "Inline role Policy Allows \"iam:PassRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-role-policy-allows-sts-AssumeRole",
+      "title": "Inline role Policy Allows \"sts:AssumeRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-user-policy-allows-NotActions",
+      "title": "Inline user Policy Allows \"NotActions\"",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-user-policy-allows-iam-PassRole",
+      "title": "Inline user Policy Allows \"iam:PassRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-user-policy-allows-sts-AssumeRole",
+      "title": "Inline user Policy Allows \"sts:AssumeRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-lightspin-user-action-denied-for-group",
+      "title": "Policy with Denied User Actions for Group Objects",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-allows-NotActions",
+      "title": "Managed Policy Allows \"NotActions\"",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-allows-full-privileges",
+      "title": "Managed Policy Allows All Actions",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-allows-iam-PassRole",
+      "title": "Managed Policy Allows \"iam:PassRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-allows-sts-AssumeRole",
+      "title": "Managed Policy Allows \"sts:AssumeRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-no-attachments",
+      "title": "Managed Policy Not Attached to Any Entity",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-password-policy-expiration-threshold",
+      "title": "Passwords Expire after 90 Days",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-password-policy-minimum-length",
+      "title": "Minimum Password Length Too Short",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-password-policy-no-expiration",
+      "title": "Password Expiration Disabled",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-password-policy-reuse-enabled",
+      "title": "Password Policy Allows the Reuse of Passwords",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-role-with-inline-policies",
+      "title": "Role with Inline Policies",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-no-hardware-mfa",
+      "title": "Root Account without Hardware MFA",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-no-mfa",
+      "title": "Root Account without MFA",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-used-recently",
+      "title": "Root Account Used Recently",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-with-active-certs",
+      "title": "Root Account Has Active X.509 Certs",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-with-active-keys",
+      "title": "Root Account Has Active Keys",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-unused-credentials-not-disabled",
+      "title": "Credentials Unused for 90 Days or Greater Are Not Disabled",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-no-Active-key-rotation",
+      "title": "Lack of Key Rotation for 90 Days (Key Status: Active)",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-no-Inactive-key-rotation",
+      "title": "Lack of Key Rotation for 90 Days (Key Status: Inactive)",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-with-inline-policies",
+      "title": "User with inline Policies",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-with-multiple-access-keys",
+      "title": "User with Multiple API Keys",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-with-password-and-key",
+      "title": "User with Password and Keys Enabled",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-without-mfa",
+      "title": "User without MFA",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AllUsers-read",
+      "title": "Bucket world-listable (anonymous)",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AllUsers-read_acp",
+      "title": "Bucket's permissions world-readable (anonymous)",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AllUsers-write",
+      "title": "Bucket world-writable (anonymous)",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AllUsers-write_acp",
+      "title": "Bucket's permissions world-writable (anonymous)",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AuthenticatedUsers-read",
+      "title": "Bucket world-listable",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AuthenticatedUsers-read_acp",
+      "title": "Bucket's permissions world-readable",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AuthenticatedUsers-write",
+      "title": "Bucket world-writable",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AuthenticatedUsers-write_acp",
+      "title": "Bucket's permissions world-writable",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-allowing-cleartext",
+      "title": "Bucket Allowing Clear Text (HTTP) Communication",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-no-default-encryption",
+      "title": "Bucket without Default Encryption Enabled",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-no-logging",
+      "title": "Bucket Access Logging Disabled",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-no-mfa-delete",
+      "title": "Bucket without MFA Delete",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-no-versioning",
+      "title": "Bucket without Versioning",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-Delete-policy",
+      "title": "Delete Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-Get-policy",
+      "title": "Get Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-List-policy",
+      "title": "List Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-Put-policy",
+      "title": "Put Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-policy-star",
+      "title": "All Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ami-public",
+      "title": "Publicly Accessible AMI",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-default-security-group-in-use",
+      "title": "Default Security Groups in Use",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-default-security-group-with-rules",
+      "title": "Non-empty Rulesets for Default Security Groups",
+      "severity": "warning",
+      "flagged_items": 2
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ebs-default-encryption-disabled",
+      "title": "EBS Encryption By Default Is Disabled",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ebs-snapshot-not-encrypted",
+      "title": "EBS Snapshot Not Encrypted",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ebs-snapshot-public",
+      "title": "Public EBS Snapshot",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ebs-volume-not-encrypted",
+      "title": "EBS Volume Not Encrypted",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-instance-with-user-data-secrets",
+      "title": "Potential Secret in Instance User Data",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-DNS-port-to-all",
+      "title": "Security Group Opens DNS Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-MongoDB-port-to-all",
+      "title": "Security Group Opens MongoDB Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-MsSQL-port-to-all",
+      "title": "Security Group Opens MsSQL Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-MySQL-port-to-all",
+      "title": "Security Group Opens MySQL Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-NFS-port-to-all",
+      "title": "Security Group Opens NFS Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-Oracle DB-port-to-all",
+      "title": "Security Group Opens Oracle DB Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-PostgreSQL-port-to-all",
+      "title": "Security Group Opens PostgreSQL Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-RDP-port-to-all",
+      "title": "Security Group Opens RDP Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-SMTP-port-to-all",
+      "title": "Security Group Opens SMTP Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-SSH-port-to-all",
+      "title": "Security Group Opens SSH Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-TCP-port-to-all",
+      "title": "Security Group Opens TCP Port to All",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-UDP-port-to-all",
+      "title": "Security Group Opens UDP Port to All",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-all-ports",
+      "title": "Security Group Opens All Ports",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-all-ports-to-all",
+      "title": "Security Group Opens All Ports to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-all-ports-to-self",
+      "title": "Unrestricted Network Traffic within Security Group",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-icmp-to-all",
+      "title": "Security Group Allows ICMP Traffic to All",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-plaintext-port-FTP",
+      "title": "Security Group Opens FTP Port",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-plaintext-port-Telnet",
+      "title": "Security Group Opens Telnet Port",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-port-range",
+      "title": "Security Group Uses Port Range",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-whitelists-aws",
+      "title": "Security Group Whitelists AWS CIDRs",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-unused-security-group",
+      "title": "Unused Security Group",
+      "severity": "warning",
+      "flagged_items": 0
+    }
+  ],
+  "after": [
+    {
+      "service": "IAM",
+      "rule_id": "iam-assume-role-lacks-external-id-and-mfa",
+      "title": "Cross-Account AssumeRole Policy Lacks External ID and MFA",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-assume-role-policy-allows-all",
+      "title": "AssumeRole Policy Allows All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-ec2-role-without-instances",
+      "title": "Unused Role for EC2 Service",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-group-with-inline-policies",
+      "title": "Group with Inline Policies",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-group-with-no-users",
+      "title": "Group with No Users",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-group-policy-allows-NotActions",
+      "title": "Inline group Policy Allows \"NotActions\"",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-group-policy-allows-iam-PassRole",
+      "title": "Inline group Policy Allows \"iam:PassRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-group-policy-allows-sts-AssumeRole",
+      "title": "Inline group Policy Allows \"sts:AssumeRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-role-policy-allows-NotActions",
+      "title": "Inline role Policy Allows \"NotActions\"",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-role-policy-allows-iam-PassRole",
+      "title": "Inline role Policy Allows \"iam:PassRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-role-policy-allows-sts-AssumeRole",
+      "title": "Inline role Policy Allows \"sts:AssumeRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-user-policy-allows-NotActions",
+      "title": "Inline user Policy Allows \"NotActions\"",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-user-policy-allows-iam-PassRole",
+      "title": "Inline user Policy Allows \"iam:PassRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-inline-user-policy-allows-sts-AssumeRole",
+      "title": "Inline user Policy Allows \"sts:AssumeRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-lightspin-user-action-denied-for-group",
+      "title": "Policy with Denied User Actions for Group Objects",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-allows-NotActions",
+      "title": "Managed Policy Allows \"NotActions\"",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-allows-full-privileges",
+      "title": "Managed Policy Allows All Actions",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-allows-iam-PassRole",
+      "title": "Managed Policy Allows \"iam:PassRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-allows-sts-AssumeRole",
+      "title": "Managed Policy Allows \"sts:AssumeRole\" For All Resources",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-managed-policy-no-attachments",
+      "title": "Managed Policy Not Attached to Any Entity",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-password-policy-expiration-threshold",
+      "title": "Passwords Expire after 90 Days",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-password-policy-minimum-length",
+      "title": "Minimum Password Length Too Short",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-password-policy-no-expiration",
+      "title": "Password Expiration Disabled",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-password-policy-reuse-enabled",
+      "title": "Password Policy Allows the Reuse of Passwords",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-role-with-inline-policies",
+      "title": "Role with Inline Policies",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-no-hardware-mfa",
+      "title": "Root Account without Hardware MFA",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-no-mfa",
+      "title": "Root Account without MFA",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-used-recently",
+      "title": "Root Account Used Recently",
+      "severity": "danger",
+      "flagged_items": 1
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-with-active-certs",
+      "title": "Root Account Has Active X.509 Certs",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-root-account-with-active-keys",
+      "title": "Root Account Has Active Keys",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-unused-credentials-not-disabled",
+      "title": "Credentials Unused for 90 Days or Greater Are Not Disabled",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-no-Active-key-rotation",
+      "title": "Lack of Key Rotation for 90 Days (Key Status: Active)",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-no-Inactive-key-rotation",
+      "title": "Lack of Key Rotation for 90 Days (Key Status: Inactive)",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-with-inline-policies",
+      "title": "User with inline Policies",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-with-multiple-access-keys",
+      "title": "User with Multiple API Keys",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-with-password-and-key",
+      "title": "User with Password and Keys Enabled",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "IAM",
+      "rule_id": "iam-user-without-mfa",
+      "title": "User without MFA",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AllUsers-read",
+      "title": "Bucket world-listable (anonymous)",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AllUsers-read_acp",
+      "title": "Bucket's permissions world-readable (anonymous)",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AllUsers-write",
+      "title": "Bucket world-writable (anonymous)",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AllUsers-write_acp",
+      "title": "Bucket's permissions world-writable (anonymous)",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AuthenticatedUsers-read",
+      "title": "Bucket world-listable",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AuthenticatedUsers-read_acp",
+      "title": "Bucket's permissions world-readable",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AuthenticatedUsers-write",
+      "title": "Bucket world-writable",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-AuthenticatedUsers-write_acp",
+      "title": "Bucket's permissions world-writable",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-allowing-cleartext",
+      "title": "Bucket Allowing Clear Text (HTTP) Communication",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-no-default-encryption",
+      "title": "Bucket without Default Encryption Enabled",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-no-logging",
+      "title": "Bucket Access Logging Disabled",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-no-mfa-delete",
+      "title": "Bucket without MFA Delete",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-no-versioning",
+      "title": "Bucket without Versioning",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-Delete-policy",
+      "title": "Delete Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-Get-policy",
+      "title": "Get Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-List-policy",
+      "title": "List Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-Put-policy",
+      "title": "Put Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "S3",
+      "rule_id": "s3-bucket-world-policy-star",
+      "title": "All Actions Authorized to All Principals",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ami-public",
+      "title": "Publicly Accessible AMI",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-default-security-group-in-use",
+      "title": "Default Security Groups in Use",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-default-security-group-with-rules",
+      "title": "Non-empty Rulesets for Default Security Groups",
+      "severity": "warning",
+      "flagged_items": 2
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ebs-default-encryption-disabled",
+      "title": "EBS Encryption By Default Is Disabled",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ebs-snapshot-not-encrypted",
+      "title": "EBS Snapshot Not Encrypted",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ebs-snapshot-public",
+      "title": "Public EBS Snapshot",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-ebs-volume-not-encrypted",
+      "title": "EBS Volume Not Encrypted",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-instance-with-user-data-secrets",
+      "title": "Potential Secret in Instance User Data",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-DNS-port-to-all",
+      "title": "Security Group Opens DNS Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-MongoDB-port-to-all",
+      "title": "Security Group Opens MongoDB Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-MsSQL-port-to-all",
+      "title": "Security Group Opens MsSQL Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-MySQL-port-to-all",
+      "title": "Security Group Opens MySQL Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-NFS-port-to-all",
+      "title": "Security Group Opens NFS Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-Oracle DB-port-to-all",
+      "title": "Security Group Opens Oracle DB Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-PostgreSQL-port-to-all",
+      "title": "Security Group Opens PostgreSQL Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-RDP-port-to-all",
+      "title": "Security Group Opens RDP Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-SMTP-port-to-all",
+      "title": "Security Group Opens SMTP Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-SSH-port-to-all",
+      "title": "Security Group Opens SSH Port to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-TCP-port-to-all",
+      "title": "Security Group Opens TCP Port to All",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-UDP-port-to-all",
+      "title": "Security Group Opens UDP Port to All",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-all-ports",
+      "title": "Security Group Opens All Ports",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-all-ports-to-all",
+      "title": "Security Group Opens All Ports to All",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-all-ports-to-self",
+      "title": "Unrestricted Network Traffic within Security Group",
+      "severity": "warning",
+      "flagged_items": 1
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-icmp-to-all",
+      "title": "Security Group Allows ICMP Traffic to All",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-plaintext-port-FTP",
+      "title": "Security Group Opens FTP Port",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-plaintext-port-Telnet",
+      "title": "Security Group Opens Telnet Port",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-opens-port-range",
+      "title": "Security Group Uses Port Range",
+      "severity": "warning",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-security-group-whitelists-aws",
+      "title": "Security Group Whitelists AWS CIDRs",
+      "severity": "danger",
+      "flagged_items": 0
+    },
+    {
+      "service": "EC2",
+      "rule_id": "ec2-unused-security-group",
+      "title": "Unused Security Group",
+      "severity": "warning",
+      "flagged_items": 0
+    }
+  ]
+}
